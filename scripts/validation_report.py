@@ -1,4 +1,4 @@
-"""Build VALIDATION_REPORT.md for a study: per recording and per trial checks on the real data.
+"""Build docs/app/validation-report.md for a study: per recording and per trial checks on the real data.
 
 Usage: uv run python scripts/validation_report.py studies/<study> [out.md]
 """
@@ -17,7 +17,7 @@ from trailbuddy.core.analysis import load_result  # noqa: E402
 from trailbuddy.core.project import Project  # noqa: E402
 
 root = Path(sys.argv[1])
-out = Path(sys.argv[2]) if len(sys.argv) > 2 else Path("VALIDATION_REPORT.md")
+out = Path(sys.argv[2]) if len(sys.argv) > 2 else Path("docs/app/validation-report.md")
 pr = Project.load(root)
 proc = {"backend": "rtmpose", "mode": "accurate", "stride": 1}
 LABELS = Path(__file__).resolve().parents[1] / "docs" / "validation" / "manual_pole_tips.json"

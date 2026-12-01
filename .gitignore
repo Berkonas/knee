@@ -10,8 +10,13 @@ dist/
 .serena/
 # Downloaded pose model (fetched by scripts/setup)
 models/*.task
-# Participant data and outputs are never committed
-data/
+# Participant data and outputs are never committed (public repo).
+# data/ holds the raw EMG exports and the testing workbook; results/ holds generated tables and figures.
+data/*
+!data/README.md
+results/*
+!results/README.md
+~$*.xlsx
 projects/
 *.mp4
 *.mov
@@ -32,3 +37,6 @@ videos/
 studies/
 models/rtmpose/
 models/*.onnx
+
+# Old location of the EMG data (moved to data/ on 2026-12-01)
+EMG Data Collections/

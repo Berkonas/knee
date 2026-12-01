@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased – repository reorganisation (2026-12-01)
+
+- New layout: (a) the app in `src/trailbuddy/`; (b) `analysis/emg_processing.py` (was `EMG Data Collections/emg_baselines.py`); (c) `analysis/make_figures.py` placeholder for the publication figures; the workbook's calibration-model and analysis tabs parked as `analysis/legacy/workbook_analysis.py`.
+- Docs regrouped into `docs/app/`, `docs/protocol/`, `docs/report/` and `docs/research/`; `DEVELOPER.md`, `RESEARCH_PIPELINE.md` and `KNOWN_ISSUES.md` moved into `docs/app/`.
+- New: testing protocol (`docs/protocol/README.md`), EMG muscles reference (`docs/protocol/emg-muscles.md`) and report guide (`docs/report/README.md`).
+- Removed the outdated `docs/development.md` (duplicate of the developer guide) and `docs/TrailBuddy_Methods_Summary.docx` (v1 summary, superseded by `docs/app/methods.md`).
+- `data/` and `results/` are local only (participant data); CI lint now covers `analysis/`.
+
 ## 3.1.0 (2026-11-18)
 These changes follow ideas from [jeremyipark/vision-demos](https://github.com/jeremyipark/vision-demos) (Apache-2.0). All of it is re-implemented here and runs offline. Its cloud ViTPose model was not adopted, because it would upload participant videos.
 - Leg length is now the median thigh plus the median shank. The hip-to-ankle distance shrinks whenever the knee bends. This affects the spike-removal floor, the descent window and movement segmentation.

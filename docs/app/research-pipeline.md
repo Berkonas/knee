@@ -118,7 +118,7 @@ knees on loose, light-coloured trousers, while RTMPose found the knees, heels an
    * Candidate movement segments are periods of whole-body movement (mid-hip speed above 0.25 leg lengths/s, pauses
      under 0.6 s bridged), labelled descent, ascent or level by the change in hip height. They are stored as
      timestamps and the videos are never cut.
-8. **Biomechanical calculations.** Details are in the table below and in `docs/calculation-audit.md`.
+8. **Biomechanical calculations.** Details are in the table below and in `docs/app/calculation-audit.md`.
 9. **Export.** For each trial the app writes the time-series CSV, a summary table with evidence label and camera
    view, events, figures, an annotated video and a JSON file of all processing settings. For the study it writes
    within-participant comparison tables, an Excel workbook and figures.

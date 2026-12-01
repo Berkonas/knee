@@ -27,7 +27,7 @@ jobs:
       - name: Install
         run: uv sync --frozen --extra dev
       - name: Lint
-        run: uv run ruff check src tests
+        run: uv run ruff check src tests analysis
       - name: Tests
         run: uv run pytest -q -rs
       - name: App start smoke test

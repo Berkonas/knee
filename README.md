@@ -1,23 +1,45 @@
 <p align="center"><img src="assets/icon.png" width="120" alt="TrailBuddy Analyzer icon"></p>
 
-# TrailBuddy Analyzer
+# TrailBuddy trekking-pole study
 
-A desktop app for our biomechanics class project. It measures how **trekking poles change knee loading during
-stair or downhill descent**, and whether that shifts load to the **arms and shoulders**.
+Our biomechanics class project: do **trekking poles reduce knee loading during downhill and stair descent**, which
+pole length works best, and does the load shift to the **arms and shoulders**?
+
+> **Writing the report?** Start with the [report guide](docs/report/README.md) (sections 1–5 due Friday 12/4).
+
+## Repository layout
+
+| Part | Folder | What it is |
+|---|---|---|
+| **(a) Analysis app** | [`src/trailbuddy/`](src/trailbuddy/) | *TrailBuddy Analyzer*, the desktop app that turns front + side phone videos into joint angles, pole timing and knee / shoulder load estimates. Tests in `tests/`, packaging in `packaging/` and `scripts/`, icons in `assets/`. |
+| **(b) EMG processing** | [`analysis/emg_processing.py`](analysis/emg_processing.py) | Emma's (P01) Delsys EMG → MVC baselines, Table 1, Figures 1–2. |
+| **(c) Combine + figures** | [`analysis/make_figures.py`](analysis/make_figures.py) | Placeholder: will merge app, EMG and workbook data into publication figures. |
+| Parked analysis | [`analysis/legacy/`](analysis/legacy/) | The old calibration-model and analysis tabs of the workbook, as a script. |
+| Protocol | [`docs/protocol/`](docs/protocol/) | Testing SOP, equipment setup, EMG muscles and electrode sites. |
+| Report guide | [`docs/report/`](docs/report/) | Section-by-section reference for writing the report. |
+| App docs | [`docs/app/`](docs/app/) | User guide, methods, calculation audit, validation report, developer guide. |
+| Research notes | [`docs/research/`](docs/research/) | Literature, reference ranges, research questions, tool survey. |
+| Data / results | `data/`, `results/` | **Local only** (participant data; repo is public). See [data/README.md](data/README.md). |
+
+Full documentation index: [docs/README.md](docs/README.md).
+
+---
+
+# Part (a): TrailBuddy Analyzer
 
 Import your front and side phone videos. The app pairs and syncs them with the clap, then tracks the body and the poles in both views. It then computes
 joint angles and estimates knee extensor moment, quadriceps force and arm moments. Every number is labelled as
 *measured*, *video estimate*, *model estimate*, *scenario (assumed force)* or *unavailable*, so you always know how
 much to trust it.
 
-> **Status (v3.0).**
-> * Tested on every recording of our 2026-11-16 session (see [the validation report](docs/VALIDATION_REPORT.md))
+> **Status (v3.1).**
+> * Tested on every recording of our 2026-11-16 session (see [the validation report](docs/app/validation-report.md))
 >   and by automated tests on macOS, Windows and Linux.
 > * Loads have three modes: **A** video only (default, no forces), **B** scenario (stated assumptions) and **C**
 >   measured forces.
 > * Loads need each participant's **measured body mass**. Nothing is calculated from default values.
-> * Every output is traced to its equation in [the calculation audit](docs/calculation-audit.md).
-> * How each research question maps to the app, and what to collect: [research questions](docs/research-questions.md).
+> * Every output is traced to its equation in [the calculation audit](docs/app/calculation-audit.md).
+> * How each research question maps to the app, and what to collect: [research questions](docs/research/research-questions.md).
 
 ---
 
@@ -116,30 +138,27 @@ recordings.
 | Elbow and shoulder moments | Pole force along the pole axis at the hand | Model or Scenario |
 | Tibiofemoral compression, pole force from video alone | Not estimated; the app says what extra data is needed | Unavailable |
 
-All equations, assumptions and references are in **[docs/methods.md](docs/methods.md)**.
+All equations, assumptions and references are in **[docs/app/methods.md](docs/app/methods.md)**.
 
 ## 4. Documentation
 
-* [User guide and experiment workflow](docs/user-guide.md): test-day checklist and the step-by-step analysis workflow
-* [Scientific methods](docs/methods.md): every equation, assumption, unit and source
-* [Features and limitations](docs/features-and-limitations.md): what is implemented, tested, or awaiting validation
-* [Troubleshooting](docs/troubleshooting.md)
-* [Data formats](docs/data-formats.md): output files and how to import force data
-* [Research pipeline](RESEARCH_PIPELINE.md): short methods description for the report
-* [Developer guide](DEVELOPER.md): setup, architecture, packaging, troubleshooting
-* [Literature](docs/research/literature.md) and [open-source tool survey](docs/research/open-source-tools.md)
-* [Project brief summary](docs/project/assignment-summary.md) and our experimental protocol (`docs/project/`)
-* `docs/TrailBuddy_Methods_Summary.docx`: a short, readable Word summary of the math, logic and references
+See the [documentation index](docs/README.md). Most used:
+
+* [User guide and experiment workflow](docs/app/user-guide.md) and [testing protocol](docs/protocol/README.md)
+* [Scientific methods](docs/app/methods.md) and [research pipeline](docs/app/research-pipeline.md) (methods text for the report)
+* [EMG muscles and electrode sites](docs/protocol/emg-muscles.md)
+* [Known issues](docs/app/known-issues.md), [troubleshooting](docs/app/troubleshooting.md), [developer guide](docs/app/developer-guide.md)
 
 ## 5. Privacy
 
 Participant videos and results are stored only in the study folder you choose. They are never uploaded, and
-`.gitignore` keeps videos and study folders out of the repository. Use participant codes, never names.
+`.gitignore` keeps videos, study folders, `data/` (EMG exports, the testing workbook) and `results/` out of the
+repository. Use participant codes in anything committed.
 
 ## 6. Credits and licences
 
 The app's code is MIT-licensed. It builds on RTMPose and YOLOX via rtmlib (Apache-2.0; models from OpenMMLab,
 Apache-2.0), ONNX Runtime (MIT), MediaPipe (Apache-2.0), pyqtgraph (MIT), OpenCV (Apache-2.0), PySide6/Qt (LGPL-3.0),
 NumPy, SciPy, pandas and matplotlib (BSD-style), openpyxl (MIT) and imageio-ffmpeg (BSD; it bundles an FFmpeg binary).
-Biomechanics references are listed in [docs/methods.md](docs/methods.md). This is a class project, and the
+Biomechanics references are listed in [docs/app/methods.md](docs/app/methods.md). This is a class project, and the
 TrailBuddy scenario is fictional.

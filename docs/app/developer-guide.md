@@ -76,7 +76,7 @@ SmartScreen asks once: click More info, then Run anyway.
 * Source runs write `logs/app.log` in the repository. Packaged apps write `app.log` in the per-user data folder
   (`~/Library/Application Support/TrailBuddy Analyzer/logs` on macOS, `%APPDATA%\TrailBuddy Analyzer\logs` on Windows).
 * For a stale cache, delete `<study>/cache`. It is rebuilt on the next analysis.
-* For more problems, see [docs/troubleshooting.md](docs/troubleshooting.md).
+* For more problems, see [troubleshooting.md](troubleshooting.md).
 
 ## Conventions
 
