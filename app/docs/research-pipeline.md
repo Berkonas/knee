@@ -32,7 +32,7 @@ therefore tagged as a *video estimate*, a *model estimate* (when measured forces
 | Signal processing and statistics | NumPy 2.5, SciPy 1.18, pandas 3.1 | BSD |
 | Figures and tables | matplotlib 3.11, openpyxl 3.1 | PSF-based / MIT |
 
-We evaluated OpenCap, OpenSim, Sports2D, Pose2Sim and AnyBody (see `docs/research/open-source-tools.md`). They were not
+We evaluated OpenCap, OpenSim, Sports2D, Pose2Sim and AnyBody (see `study/docs/research/open-source-tools.md`). They were not
 used, either because they need calibrated multi-camera 3D capture or because they require a commercial licence.
 We chose RTMPose over MediaPipe after a side-by-side check on our side-view frames: MediaPipe misplaced the hips and
 knees on loose, light-coloured trousers, while RTMPose found the knees, heels and toes.
@@ -97,7 +97,7 @@ knees on loose, light-coloured trousers, while RTMPose found the knees, heels an
    * Tip error against the 16 hand labels through the full pipeline: median 13 px, 90th percentile 25 px. With
      each frame left out of the calibration in turn the median is 12 px. Before this change it was median 30 px.
      13 of 16 tips were found and none were on the wrong object. The labels are in
-     `docs/validation/manual_pole_tips.json`.
+     `app/docs/validation/manual_pole_tips.json`.
    * Detections are removed if they jump in angle or position between frames, or last fewer than five frames.
    * Users can override any frame with a manual click.
 6. **Signal conditioning.**
@@ -118,7 +118,7 @@ knees on loose, light-coloured trousers, while RTMPose found the knees, heels an
    * Candidate movement segments are periods of whole-body movement (mid-hip speed above 0.25 leg lengths/s, pauses
      under 0.6 s bridged), labelled descent, ascent or level by the change in hip height. They are stored as
      timestamps and the videos are never cut.
-8. **Biomechanical calculations.** Details are in the table below and in `docs/app/calculation-audit.md`.
+8. **Biomechanical calculations.** Details are in the table below and in `app/docs/calculation-audit.md`.
 9. **Export.** For each trial the app writes the time-series CSV, a summary table with evidence label and camera
    view, events, figures, an annotated video and a JSON file of all processing settings. For the study it writes
    within-participant comparison tables, an Excel workbook and figures.
@@ -267,4 +267,4 @@ pairing score and the software version. Dependencies are pinned in `uv.lock`.
 [7] Hopkins W.G. (2000) *Sports Med* 30:1–15.
 [8] de Leva P. (1996) *J Biomech* 29:1223–1230.
 [9] Herr H., Popovic M. (2008) *J Exp Biol* 211:467–481.
-[10] Zhang et al. (2020) *Appl Bionics Biomech*, doi:10.1155/2020/7451683, Tables 7–9 (including Riener et al. 2002 and McFadyen & Winter 1988); see `docs/research/reference-ranges.md`.
+[10] Zhang et al. (2020) *Appl Bionics Biomech*, doi:10.1155/2020/7451683, Tables 7–9 (including Riener et al. 2002 and McFadyen & Winter 1988); see `study/docs/research/reference-ranges.md`.

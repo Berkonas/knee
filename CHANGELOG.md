@@ -6,7 +6,8 @@
 - Docs regrouped into `docs/app/`, `docs/protocol/`, `docs/report/` and `docs/research/`; `DEVELOPER.md`, `RESEARCH_PIPELINE.md` and `KNOWN_ISSUES.md` moved into `docs/app/`.
 - New: testing protocol (`docs/protocol/README.md`), EMG muscles reference (`docs/protocol/emg-muscles.md`) and report guide (`docs/report/README.md`).
 - Removed the outdated `docs/development.md` (duplicate of the developer guide) and `docs/TrailBuddy_Methods_Summary.docx` (v1 summary, superseded by `docs/app/methods.md`).
-- `data/` and `results/` are local only (participant data); CI lint now covers `analysis/`.
+- Top level is now three folders: `app/` (the app: source, tests, packaging, scripts, assets, app docs, `pyproject.toml`/`uv.lock`), `study/` (testing workbook, protocol and report docs, Emma's EMG exports and videos, app study folders) and `analysis/` (Python scripts and their local `results/`). Run the scripts with `uv run --project app python analysis/…`.
+- Participant data in `study/` and generated `analysis/results/` stay local (public repo); CI runs in `app/` and lints `analysis/`.
 
 ## 3.1.0 (2026-11-18)
 These changes follow ideas from [jeremyipark/vision-demos](https://github.com/jeremyipark/vision-demos) (Apache-2.0). All of it is re-implemented here and runs offline. Its cloud ViTPose model was not adopted, because it would upload participant videos.

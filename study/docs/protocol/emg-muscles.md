@@ -183,7 +183,7 @@ Same for every muscle:
 
 ## 7. Signal processing
 
-Implemented in [`analysis/emg_processing.py`](../../analysis/emg_processing.py):
+Implemented in [`analysis/emg_processing.py`](../../../analysis/emg_processing.py):
 
 | Step | Setting | Why |
 |---|---|---|
@@ -219,7 +219,7 @@ sensor; only the ones on the tested muscles carry signal.
 ## 9. P01 MVC results and data-quality notes
 
 From the last run of `analysis/emg_processing.py` (2026-12-01, SciPy filter). Values are 500 ms RMS in µV.
-Full table and figures: `results/emg/P01_Emma/` (Table 1, Fig 1 derivation, Fig 2 overview).
+Full table and figures: `analysis/results/emg/P01_Emma/` (Table 1, Fig 1 derivation, Fig 2 overview).
 
 | Ch | Muscle | Sensor | Rest | T1 | T2 | T3 | **MVC** | Best-two diff | SNR | Status |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -271,7 +271,7 @@ rerun the script in the project environment so the sheet and the figures match.
   pole force. Pick the arm muscle with the highest R² (≥ 0.8 good, 0.5–0.8 fair, below 0.5 do not use); default
   triceps. Leg muscles often have slope ≈ 0 or negative, because pushing on the poles unloads the legs. Static
   pushing on a scale is not dynamic walking, so treat the estimate as relative. Implemented in
-  [`analysis/legacy/workbook_analysis.py`](../../analysis/legacy/workbook_analysis.py).
+  [`analysis/legacy/workbook_analysis.py`](../../../analysis/legacy/workbook_analysis.py).
 
 ## 11. References
 

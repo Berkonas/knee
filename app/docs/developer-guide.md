@@ -2,6 +2,9 @@
 
 ## Install and run from source
 
+Run every command below from the `app/` folder of the repository (`cd app`). From the repository root, use
+`uv run --project app …` instead.
+
 ```bash
 # 1. uv (Python manager): https://docs.astral.sh/uv/   (macOS/Linux: curl -LsSf https://astral.sh/uv/install.sh | sh)
 uv sync --extra dev            # Python 3.12 + pinned dependencies (uv.lock) in ./.venv
@@ -73,7 +76,7 @@ SmartScreen asks once: click More info, then Run anyway.
 
 ## Logs and troubleshooting
 
-* Source runs write `logs/app.log` in the repository. Packaged apps write `app.log` in the per-user data folder
+* Source runs write `app/logs/app.log`. Packaged apps write `app.log` in the per-user data folder
   (`~/Library/Application Support/TrailBuddy Analyzer/logs` on macOS, `%APPDATA%\TrailBuddy Analyzer\logs` on Windows).
 * For a stale cache, delete `<study>/cache`. It is rebuilt on the next analysis.
 * For more problems, see [troubleshooting.md](troubleshooting.md).

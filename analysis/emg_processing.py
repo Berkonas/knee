@@ -10,7 +10,7 @@ Trigno exports into the EMG numbers and figures used in the report.
 What this script does
 ---------------------
 1. Reads every Delsys Trigno CSV export in the participant folder
-   (``data/emg/P01_Emma``, kept on the local machine and not committed).
+   (``study/emg/P01_Emma``, kept on the local machine and not committed).
 2. For each muscle that the testing SOP normalises (8 "sheet channels"),
    it finds the Delsys sensor that was actually on that muscle (see
    ``MUSCLES`` below; this mapping comes from the notes written on the
@@ -24,7 +24,7 @@ What this script does
 4. Per muscle: **MVC = max of the trial peaks**, resting RMS = mean of the
    per-trial resting values, signal-to-noise = MVC / resting RMS, and the
    SOP reliability check "best two trials differ by > 10 % → redo".
-5. Writes publication-ready outputs into ``results/emg/P01_Emma``:
+5. Writes publication-ready outputs into ``analysis/results/emg/P01_Emma``:
      * ``Table1_EMG_baselines.csv`` / ``.xlsx``     – numbers for the report
      * ``Table1_EMG_baselines.png`` / ``.pdf``      – the same table typeset
      * ``Fig1_baseline_derivation.png`` / ``.pdf``  – how rest and MVC are
@@ -32,7 +32,7 @@ What this script does
      * ``Fig2_all_tests_summary.png`` / ``.pdf``    – every test and trial
        recorded, its value, and its data status
 6. Optionally (on by default) writes resting RMS and trial peaks into the
-   participant's tab of ``data/TrailBuddy_Testing_SOP.xlsx`` (section 2, MVC),
+   participant's tab of ``study/TrailBuddy_Testing_SOP.xlsx`` (section 2, MVC),
    so the spreadsheet formulas (MVC = max, % difference, %MVC in the pole
    calibration) work off the same numbers as the figures.
 
@@ -44,7 +44,7 @@ How to run
 ----------
 From the repository root (uses the project's own environment)::
 
-    uv run python analysis/emg_processing.py
+    uv run --project app python analysis/emg_processing.py
 
 or with any Python ≥ 3.10 that has numpy, pandas, matplotlib and openpyxl
 (scipy is used for the filter when available; otherwise an equivalent
@@ -87,9 +87,9 @@ from matplotlib.patches import Patch, Rectangle  # noqa: E402
 REPO = Path(__file__).resolve().parents[1]          # repository root
 PARTICIPANT_ID = "P01"
 PARTICIPANT_NAME = "Emma"                            # also the workbook tab name
-PARTICIPANT_DIR = REPO / "data" / "emg" / f"{PARTICIPANT_ID}_{PARTICIPANT_NAME}"
-OUT_DIR = REPO / "results" / "emg" / f"{PARTICIPANT_ID}_{PARTICIPANT_NAME}"
-WORKBOOK = REPO / "data" / "TrailBuddy_Testing_SOP.xlsx"
+PARTICIPANT_DIR = REPO / "study" / "emg" / f"{PARTICIPANT_ID}_{PARTICIPANT_NAME}"
+OUT_DIR = REPO / "analysis" / "results" / "emg" / f"{PARTICIPANT_ID}_{PARTICIPANT_NAME}"
+WORKBOOK = REPO / "study" / "TrailBuddy_Testing_SOP.xlsx"
 
 # Signal-processing parameters (SENIAM / ISEK conventions)
 BANDPASS_HZ = (20.0, 450.0)   # surface-EMG band of interest

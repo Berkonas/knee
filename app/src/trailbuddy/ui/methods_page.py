@@ -1,5 +1,5 @@
 """Methods: a compact reference. Evidence labels, analysis modes, the core equations, and a searchable
-metric list; the full derivations live in docs/app/research-pipeline.md and docs/app/calculation-audit.md."""
+metric list; the full derivations live in app/docs/research-pipeline.md and app/docs/calculation-audit.md."""
 
 from __future__ import annotations
 
@@ -26,7 +26,7 @@ force from the COP toward the body COM (vertical force is an alternative assumpt
 <tr><td><b>Measured force</b></td><td>2D Newton–Euler: F<sub>p</sub> = m a − m g − F<sub>d</sub>; M<sub>p</sub> = Iα − M<sub>d</sub> − r<sub>p</sub>×F<sub>p</sub> − r<sub>d</sub>×F<sub>d</sub></td></tr>
 </table>
 <p><b>Never estimated from video:</b> tibiofemoral compression, shoulder contact force, fatigue, pain or injury risk.</p>
-<p style="color:#7A8582">Full equations, assumptions and references: docs/app/research-pipeline.md and docs/app/calculation-audit.md
+<p style="color:#7A8582">Full equations, assumptions and references: app/docs/research-pipeline.md and app/docs/calculation-audit.md
 in the project folder.</p>
 """
 

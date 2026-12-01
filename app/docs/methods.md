@@ -229,7 +229,7 @@ offsets within 5 ms on raw audio and within 8 ms after AAC encoding in MP4 files
 
 Each metric card shows the trial value against a published band for healthy adults descending stairs. The band is
 either mean ± 1 SD of a cited cohort or the range of study means from a review (`core/reference.py`; details and
-verification status in [research/reference-ranges.md](research/reference-ranges.md)):
+verification status in [research/reference-ranges.md](../../study/docs/research/reference-ranges.md)):
 
 | Metric | Band | Source |
 |---|---|---|
@@ -281,8 +281,8 @@ are never treated as independent participants, and no p-values are computed (n =
 
 ## References
 
-Full annotated list with verified DOIs: [research/literature.md](research/literature.md). Tool survey:
-[research/open-source-tools.md](research/open-source-tools.md).
+Full annotated list with verified DOIs: [research/literature.md](../../study/docs/research/literature.md). Tool survey:
+[research/open-source-tools.md](../../study/docs/research/open-source-tools.md).
 
 * Abdel-Aziz, Y. I., & Karara, H. M. (1971/2015). Direct linear transformation… *Photogramm. Eng. Remote Sens., 81*(2), 103–107. https://doi.org/10.14358/PERS.81.2.103
 * Bazarevsky, V., et al. (2020). BlazePose: On-device real-time body pose tracking. arXiv:2006.10204.

@@ -31,8 +31,8 @@ Write the methods as planned **and** say plainly what was collected. Do not desc
 
 | Data | Status | Where |
 |---|---|---|
-| **Pilot video session**, CREATE Lab, 2026-11-16 | 23 recordings → 13 trials, 3 people (P01–P03), **stairs only**. Conditions were never assigned (`UNSET`) and body mass/height were not entered, so no loads were computed. Used to build and validate the app. | `Videos/` and `studies/CREATE_2026-11-16` (local); [validation report](../app/validation-report.md) |
-| **EMG MVC tests, P01** (19–20 Nov) | 14 Delsys files, 11 with signal. MVCs for VL, gastrocnemius, triceps, anterior deltoid (+ 7 extra sites). **No upper-trapezius MVC** (empty exports). VM and BF not collected, LD skipped. | `data/emg/P01_Emma/` (local); `results/emg/P01_Emma/`; [emg-muscles.md §9](../protocol/emg-muscles.md#9-p01-mvc-results-and-data-quality-notes) |
+| **Pilot video session**, CREATE Lab, 2026-11-16 | 23 recordings → 13 trials, 3 people (P01–P03), **stairs only**. Conditions were never assigned (`UNSET`) and body mass/height were not entered, so no loads were computed. Used to build and validate the app. | `study/videos/` and `study/app_studies/CREATE_2026-11-16` (local); [validation report](../../../app/docs/validation-report.md) |
+| **EMG MVC tests, P01** (19–20 Nov) | 14 Delsys files, 11 with signal. MVCs for VL, gastrocnemius, triceps, anterior deltoid (+ 7 extra sites). **No upper-trapezius MVC** (empty exports). VM and BF not collected, LD skipped. | `study/emg/P01_Emma/` (local); `analysis/results/emg/P01_Emma/`; [emg-muscles.md §9](../protocol/emg-muscles.md#9-p01-mvc-results-and-data-quality-notes) |
 | **Pole-push calibration, P01** | 12 holds (Rest, Light, Medium, Strong × 3), scale readings only. **Achieved 4 / 14 / 29 / 40 % BW** against targets 0 / 25 / 50 / 75 %. No EMG during holds entered yet. | Workbook §3; [protocol §4](../protocol/README.md#4-pole-push-calibration-bathroom-scale) |
 | **Main study, P01: 45 walking trials** (3 terrains × 4 pole conditions × 3 reps + 9 pressure-cue) | Planned. Trial log rows exist with conditions and run order; **no walking-trial videos, EMG or app outputs are entered yet.** | Workbook §4; [protocol §6](../protocol/README.md#6-run-order-for-p01) |
 | Body measurements P01 | Entered (mass, height, segment lengths). Measured standard pole length still blank. | Workbook §1 |
@@ -203,8 +203,8 @@ evidence-graded claims. Pick 3–4 RQs as primary (RQ1, RQ2, RQ3, RQ4) and call 
 ## 5. Methodology  (Berk)
 
 Full step-by-step protocol: [docs/protocol/README.md](../protocol/README.md). App methods with every equation:
-[docs/app/methods.md](../app/methods.md), [docs/app/research-pipeline.md](../app/research-pipeline.md) (written as
-a methods section, reuse freely) and [docs/app/calculation-audit.md](../app/calculation-audit.md).
+[docs/app/methods.md](../../../app/docs/methods.md), [docs/app/research-pipeline.md](../../../app/docs/research-pipeline.md) (written as
+a methods section, reuse freely) and [docs/app/calculation-audit.md](../../../app/docs/calculation-audit.md).
 
 ### 4.1 Participants
 * One healthy young adult (P01), no knee or shoulder injury, informed consent. Report sex, age, height, mass, BMI,
@@ -238,13 +238,13 @@ self-selected speed, no handrail) → rest 1–2 min between conditions, 5 min b
 * Scale readings (kg) for the calibration; stopwatch descent time; trial log in the workbook.
 
 ### 4.6 Data processing
-* **Video → kinematics** (TrailBuddy Analyzer, [research-pipeline.md](../app/research-pipeline.md)): audio-based
+* **Video → kinematics** (TrailBuddy Analyzer, [research-pipeline.md](../../../app/docs/research-pipeline.md)): audio-based
   pairing and clap sync; YOLOX + RTMPose-x 2D keypoints (Halpe-26, incl. heels and toes); markerless pole
   detection; spike removal, gap fill ≤ 0.1 s, 6 Hz zero-lag Butterworth; joint angles; foot contacts (velocity
   threshold); pole plant timing.
-* **EMG** ([analysis/emg_processing.py](../../analysis/emg_processing.py)): DC removal, 20–450 Hz 4th-order
+* **EMG** ([analysis/emg_processing.py](../../../analysis/emg_processing.py)): DC removal, 20–450 Hz 4th-order
   zero-phase Butterworth, 500 ms moving RMS for MVC peaks, 100 ms RMS mean over the descent for trials, %MVC.
-* **Calibration** ([analysis/legacy/workbook_analysis.py](../../analysis/legacy/workbook_analysis.py)): linear fit
+* **Calibration** ([analysis/legacy/workbook_analysis.py](../../../analysis/legacy/workbook_analysis.py)): linear fit
   %MVC vs pole force per muscle; inverse gives pole force from walking EMG.
 * **Statistics:** n = 1, so mean ± SD of 3 reps per condition; change vs no poles; a change counts as "larger
   than noise" if |Δ| > 1.96·√(SD₁²/n₁ + SD₂²/n₂) (Hopkins 2000); Spearman ρ for correlations; no p-values.
@@ -284,7 +284,7 @@ measured side.
 List from [§8](#8-assumptions). Validation we have: automated tests vs hand calculations and a pendulum;
 pole-tip error median 13 px (≈ 4 cm) vs 16 hand labels; keypoint jitter reduced 22–70 % with the tracked-crop
 RTMPose; pilot knee moment 1.4–1.8 N·m/kg vs published 1.0–1.6 N·m/kg (at or above the top of the range). See
-[validation-report.md](../app/validation-report.md) and [known-issues.md](../app/known-issues.md).
+[validation-report.md](../../../app/docs/validation-report.md) and [known-issues.md](../../../app/docs/known-issues.md).
 
 ### 5.7 Sensitivity and uncertainty analysis
 The app recomputes every scenario trial over a grid: support model (static, dynamic) × force direction (toward
@@ -296,18 +296,18 @@ EMG MVC reliability (best-two difference), calibration rep spread (a few % BW).
 
 ## 6. Results
 
-Planned figures (placeholders generated by [analysis/make_figures.py](../../analysis/make_figures.py)) and the
+Planned figures (placeholders generated by [analysis/make_figures.py](../../../analysis/make_figures.py)) and the
 existing EMG outputs:
 
 | Section | What to show | Figure / table | Source |
 |---|---|---|---|
-| 6.1 With vs without poles | Knee moment, quadriceps force, knee flexion, speed per terrain | Fig 3 | App Compare → *By condition*; `results/legacy_analysis/A_terrain_by_condition.csv` |
+| 6.1 With vs without poles | Knee moment, quadriceps force, knee flexion, speed per terrain | Fig 3 | App Compare → *By condition*; `analysis/results/legacy_analysis/A_terrain_by_condition.csv` |
 | 6.2 Knee loading | Δ % vs no poles with the noise threshold | Fig 3 | same |
 | 6.3 Pole length | Standard vs −5 vs +5 cm | Fig 3 | App Compare → *Pole length* |
 | 6.4 Technique / pressure | Pressure-cue block: leg vs arm vs total %MVC, est. pole load; plant timing | Fig 5, Fig 8 | `B_pressure_cue_tradeoff.csv`, `D_correlations.csv` |
 | 6.5 Arms and shoulders | Shoulder and elbow moments; triceps / deltoid %MVC; knee–shoulder trade-off | Fig 4 | App Compare → *Trade-off* |
 | 6.6 Repeatability | SD and CV across 3 reps; MVC reliability | Table A col. SD; EMG Table 1 | |
-| Methods results | EMG baselines | Table 1, Fig 1, Fig 2 | `results/emg/P01_Emma/` |
+| Methods results | EMG baselines | Table 1, Fig 1, Fig 2 | `analysis/results/emg/P01_Emma/` |
 | Methods results | Scale calibration achieved vs target | Fig 6 / protocol §4 table | Workbook §3 |
 
 Always give units, n per cell, mean ± SD, and the evidence label (measured / video / scenario).
@@ -379,12 +379,12 @@ Answer each primary RQ in one or two sentences, restate the claim verdicts, and 
 ## 11. Appendix
 
 * **11.1 GitHub link:** https://github.com/Berkonas/knee (public; participant data are not in it).
-* **11.2 Full data:** workbook `data/TrailBuddy_Testing_SOP.xlsx` (Emma tab), EMG Table 1 and figures in
-  `results/emg/P01_Emma/`, legacy analysis CSVs in `results/legacy_analysis/`, app exports per trial. Attach these
+* **11.2 Full data:** workbook `study/TrailBuddy_Testing_SOP.xlsx` (Emma tab), EMG Table 1 and figures in
+  `analysis/results/emg/P01_Emma/`, legacy analysis CSVs in `analysis/results/legacy_analysis/`, app exports per trial. Attach these
   as files with the report, not through GitHub.
-* **11.3 Derivations:** equations in [methods.md](../app/methods.md) and [calculation-audit.md](../app/calculation-audit.md).
-* **11.4 Code:** app (`src/trailbuddy`), EMG (`analysis/emg_processing.py`), legacy analysis and figures
-  (`analysis/`). Versions are pinned in `uv.lock`.
+* **11.3 Derivations:** equations in [methods.md](../../../app/docs/methods.md) and [calculation-audit.md](../../../app/docs/calculation-audit.md).
+* **11.4 Code:** app (`app/src/trailbuddy`), EMG (`analysis/emg_processing.py`), legacy analysis and figures
+  (`analysis/`). Versions are pinned in `app/uv.lock`.
 
 ### Terminology
 

@@ -186,7 +186,7 @@ class MainWindow(QMainWindow):
     def _about(self):
         QMessageBox.about(self, APP_NAME, f"<b>{APP_NAME}</b> {__version__}<br>Video-based biomechanics for "
                           "trekking-pole descent experiments (CREATE Lab class project).<br><br>Body tracking: RTMPose / "
-                          "YOLOX via rtmlib (Apache-2.0), MediaPipe (Apache-2.0). See docs/app/research-pipeline.md.")
+                          "YOLOX via rtmlib (Apache-2.0), MediaPipe (Apache-2.0). See app/docs/research-pipeline.md.")
 
     def _project_changed(self):
         p = self.state.project

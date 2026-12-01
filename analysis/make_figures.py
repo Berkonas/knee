@@ -7,13 +7,13 @@ Part (c) of the project layout. This script will merge the three data
 sources of the study into the final report figures and tables:
 
 1. **TrailBuddy Analyzer (video app)** – per-trial summary tables exported
-   from the app study folder (``studies/<study>/trials/<trial>/summary.csv``):
+   from the app study folder (``study/app_studies/<study>/trials/<trial>/``):
    knee flexion, knee extensor moment (scenario or measured), quadriceps
    force, shoulder/elbow moments, pole plant timing, trunk lean, speed.
 2. **EMG** – MVC baselines and walking-trial %MVC from
-   ``analysis/emg_processing.py`` (``results/emg/P01_Emma/``).
+   ``analysis/emg_processing.py`` (``analysis/results/emg/P01_Emma/``).
 3. **Testing workbook** – trial conditions, pole-push calibration and
-   validity flags from ``data/TrailBuddy_Testing_SOP.xlsx`` (Emma tab).
+   validity flags from ``study/TrailBuddy_Testing_SOP.xlsx`` (Emma tab).
 
 Nothing here is computed yet. Each figure function below documents what it
 will show and which inputs it needs, and currently only writes a labelled
@@ -22,7 +22,7 @@ will show and which inputs it needs, and currently only writes a labelled
 
 Run from the repository root::
 
-    uv run python analysis/make_figures.py            # writes results/figures/
+    uv run --project app python analysis/make_figures.py   # writes analysis/results/figures/
 """
 
 from __future__ import annotations
@@ -36,10 +36,10 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 
 REPO = Path(__file__).resolve().parents[1]
-OUT_DIR = REPO / "results" / "figures"
-STUDY_DIR = REPO / "studies"                       # TrailBuddy app studies (local only)
-EMG_DIR = REPO / "results" / "emg" / "P01_Emma"    # from analysis/emg_processing.py
-WORKBOOK = REPO / "data" / "TrailBuddy_Testing_SOP.xlsx"
+OUT_DIR = REPO / "analysis" / "results" / "figures"
+STUDY_DIR = REPO / "study" / "app_studies"         # TrailBuddy app studies (local only)
+EMG_DIR = REPO / "analysis" / "results" / "emg" / "P01_Emma"  # from emg_processing.py
+WORKBOOK = REPO / "study" / "TrailBuddy_Testing_SOP.xlsx"
 
 # One style for every figure in the report (journal-like defaults).
 STYLE = {

@@ -2,7 +2,7 @@
 
 This is the standard operating procedure for the TrailBuddy trekking-pole study. It replaces the **SOP** and
 **Equipment & Setup** tabs that used to be in `TrailBuddy_Testing_SOP.xlsx`. The workbook now holds only the
-participant data sheet (see [`data/README.md`](../../data/README.md)). EMG electrode sites and MVC tests are in
+participant data sheet (see [`study/README.md`](../../README.md)). EMG electrode sites and MVC tests are in
 [emg-muscles.md](emg-muscles.md).
 
 **Changes on 2026-12-01**
@@ -10,7 +10,7 @@ participant data sheet (see [`data/README.md`](../../data/README.md)). EMG elect
   workbook and from the design.
 * The **baseline countermovement jumps** (old step 16 / workbook section 4) are **dropped**.
 * The calibration model and the analysis summary moved out of the workbook into
-  [`analysis/legacy/workbook_analysis.py`](../../analysis/legacy/workbook_analysis.py).
+  [`analysis/legacy/workbook_analysis.py`](../../../analysis/legacy/workbook_analysis.py).
 
 ---
 
@@ -20,7 +20,7 @@ participant data sheet (see [`data/README.md`](../../data/README.md)). EMG elect
 
 **Secondary questions.** Which pole length works best (standard, −5 cm, +5 cm)? Do pole pressure, placement and
 timing shift effort from the knee to the arm and shoulder? The ten numbered research questions (RQ1–RQ10) are in
-[`docs/research/research-questions.md`](../research/research-questions.md).
+[`study/docs/research/research-questions.md`](../research/research-questions.md).
 
 | Factor | Levels |
 |---|---|
@@ -79,7 +79,7 @@ Do the steps in order. Times are approximate. "Workbook §n" means section *n* o
 | 21 | After | Remove sensors, back up | Copy all videos and EMG files to two places the same day. Rename videos to the "Rename files to" column. | Workbook §4 | 15 |
 | 22 | After | EMG processing | `analysis/emg_processing.py`: band-pass 20–450 Hz, RMS. Per trial, mean RMS over the descent (first to last foot contact). Enter it in the ch1–8 RMS columns. | Workbook §4 | – |
 | 23 | After | TrailBuddy app | Import the session; check pairing and clap sync (flag doubtful ones). Enter body measurements and trial conditions. Use "Est. pole load (%BW)" as the scenario pole force. Copy the app outputs back into the trial log. | Workbook §4 | – |
-| 24 | After | Review results | `analysis/legacy/workbook_analysis.py` (condition summaries, pressure-cue trade-off, correlations); later `analysis/make_figures.py`. | `results/` | – |
+| 24 | After | Review results | `analysis/legacy/workbook_analysis.py` (condition summaries, pressure-cue trade-off, correlations); later `analysis/make_figures.py`. | `analysis/results/` | – |
 
 **Total per participant:** about 3 h 20 min from consent to backup (steps 6–21).
 
@@ -227,18 +227,18 @@ What this tells you for the report:
 ## 7. After the session
 
 1. Back up all videos and EMG files to two places the same day.
-2. EMG: put the Delsys CSV exports in `data/emg/P01_Emma/` and run `uv run python analysis/emg_processing.py`.
-3. Video: import the session into the TrailBuddy app (see [`docs/app/user-guide.md`](../app/user-guide.md)),
+2. EMG: put the Delsys CSV exports in `study/emg/P01_Emma/` and run `uv run --project app python analysis/emg_processing.py`.
+3. Video: import the session into the TrailBuddy app (see [`app/docs/user-guide.md`](../../../app/docs/user-guide.md)),
    check pairing and sync, enter the body measurements and conditions, analyse, and copy the app outputs into the
    trial log.
-4. Run `uv run python analysis/legacy/workbook_analysis.py` for the condition summaries.
+4. Run `uv run --project app python analysis/legacy/workbook_analysis.py` for the condition summaries.
 
 ## 8. Files
 
 | What | Where |
 |---|---|
-| Participant data sheet (body measures, MVC, calibration, trial log) | `data/TrailBuddy_Testing_SOP.xlsx` (local only) |
-| Original workbook before the 2026-12-01 cleanup | `data/archive/` (local only) |
-| Raw EMG exports | `data/emg/P01_Emma/` (local only) |
-| Videos | `Videos/` (local only; contain GPS metadata) |
-| Original protocol documents | [`docs/project/`](../project/) |
+| Participant data sheet (body measures, MVC, calibration, trial log) | `study/TrailBuddy_Testing_SOP.xlsx` (local only) |
+| Original workbook before the 2026-12-01 cleanup | `study/archive/` (local only) |
+| Raw EMG exports | `study/emg/P01_Emma/` (local only) |
+| Videos | `study/videos/` (local only; contain GPS metadata) |
+| Original protocol documents | [`study/docs/project/`](../project/) |

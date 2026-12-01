@@ -1,42 +1,34 @@
+# Python, tools, OS
 __pycache__/
 *.pyc
 .venv/
 .pytest_cache/
 .ruff_cache/
-build/
-dist/
 *.egg-info/
 .DS_Store
 .serena/
-# Downloaded pose model (fetched by scripts/setup)
-models/*.task
-# Participant data and outputs are never committed (public repo).
-# data/ holds the raw EMG exports and the testing workbook; results/ holds generated tables and figures.
-data/*
-!data/README.md
-results/*
-!results/README.md
 ~$*.xlsx
+
+# app/: build outputs, downloaded pose models, logs, local launcher
+app/build/
+app/dist/
+app/logs/
+app/models/
+*.app/
 projects/
+
+# Videos never go in git (participant data, GPS metadata); test clips excepted
 *.mp4
 *.mov
 *.MOV
 *.avi
-!tests/data/*.mp4
-# Local launcher app and logs created by scripts/install_mac.command
-*.app/
-logs/
+!app/tests/data/*.mp4
 
-# Experimental recordings (participant data, contain GPS metadata): never committed
-Videos/
-videos/
-*.MOV
-*.mov
+# study/: participant data stay local (public repo). Only the READMEs and docs/ are committed.
+study/*
+!study/README.md
+!study/docs/
 
-# Study folders (participant results) stay local
-studies/
-models/rtmpose/
-models/*.onnx
-
-# Old location of the EMG data (moved to data/ on 2026-12-01)
-EMG Data Collections/
+# analysis/: generated tables and figures stay local
+analysis/results/*
+!analysis/results/README.md
