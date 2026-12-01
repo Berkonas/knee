@@ -23,4 +23,4 @@ We checked each tool's licence and last activity from GitHub's API on 2026-11-17
 - `core/filters.py`: display filter (zero-lag 8 Hz), plausibility masking, One Euro (live use only).
 - `core/pole_auto.py`: dark-tip extension calibrated on hand labels.
 
-The exact jitter and tip-error numbers are in `docs/app/research-pipeline.md` and `docs/app/validation-report.md`.
+The exact jitter and tip-error numbers are in `app/docs/research-pipeline.md` and `app/docs/validation-report.md`.

@@ -20,11 +20,11 @@ formulas), so it works on a workbook that has never been opened in Excel.
 
 Run from the repository root::
 
-    uv run python analysis/legacy/workbook_analysis.py
-    uv run python analysis/legacy/workbook_analysis.py --estimator "Anterior deltoid"
-    uv run python analysis/legacy/workbook_analysis.py --write-workbook   # fill column AM
+    uv run --project app python analysis/legacy/workbook_analysis.py
+    uv run --project app python analysis/legacy/workbook_analysis.py --estimator "Anterior deltoid"
+    uv run --project app python analysis/legacy/workbook_analysis.py --write-workbook   # fill column AM
 
-Outputs (CSV) go to ``results/legacy_analysis/``. Sections that have no data
+Outputs (CSV) go to ``analysis/results/legacy_analysis/``. Sections that have no data
 yet are written with empty cells rather than guessed.
 
 Caveats carried over from the workbook
@@ -49,8 +49,8 @@ import numpy as np
 import pandas as pd
 
 REPO = Path(__file__).resolve().parents[2]
-WORKBOOK = REPO / "data" / "TrailBuddy_Testing_SOP.xlsx"
-OUT_DIR = REPO / "results" / "legacy_analysis"
+WORKBOOK = REPO / "study" / "TrailBuddy_Testing_SOP.xlsx"
+OUT_DIR = REPO / "analysis" / "results" / "legacy_analysis"
 G = 9.81
 
 # The 8 EMG channels of the participant tab, in order, with the approximate

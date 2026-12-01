@@ -20,9 +20,14 @@ jobs:
           - os: windows-latest
             artifact: TrailBuddy-Analyzer-Windows-x64
     runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        working-directory: app
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v6
+        with:
+          working-directory: app
       - name: Install
         run: uv sync --frozen --extra build
       - name: Download pose models to bundle
@@ -65,13 +70,13 @@ jobs:
         with:
           name: ${{ matrix.artifact }}
           path: |
-            ${{ matrix.artifact }}.dmg
-            ${{ matrix.artifact }}-Setup.exe
+            app/${{ matrix.artifact }}.dmg
+            app/${{ matrix.artifact }}-Setup.exe
           if-no-files-found: error
       - name: Attach to release
         if: startsWith(github.ref, 'refs/tags/')
         uses: softprops/action-gh-release@v2
         with:
           files: |
-            ${{ matrix.artifact }}.dmg
-            ${{ matrix.artifact }}-Setup.exe
+            app/${{ matrix.artifact }}.dmg
+            app/${{ matrix.artifact }}-Setup.exe

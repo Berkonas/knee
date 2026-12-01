@@ -127,7 +127,7 @@ class AnalysisForm(QObject):
         f.addRow("Assumed force", self.pole_pct)
         row = QHBoxLayout()
         self.btn_force = QPushButton("Import force CSV…")
-        self.btn_force.setToolTip("Force plate, instrumented step or pole load cell (see docs/app/data-formats.md)")
+        self.btn_force.setToolTip("Force plate, instrumented step or pole load cell (see app/docs/data-formats.md)")
         self.btn_force.clicked.connect(self._pick_force)
         self.btn_force_clear = QPushButton("Clear")
         self.btn_force_clear.clicked.connect(lambda: self.set_force_file(""))

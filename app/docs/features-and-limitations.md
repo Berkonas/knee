@@ -53,7 +53,7 @@ measurements before we can claim it is accurate.
 * **Muscle fatigue scores.** Deliberately not implemented, because no published model is defensible for 2D video
   without strength testing or EMG (methods §12). The app reports mechanical-demand metrics and repetition trends
   instead.
-* **OpenCap / OpenSim integration.** Evaluated, not integrated in v1 (see `docs/research/open-source-tools.md`).
+* **OpenCap / OpenSim integration.** Evaluated, not integrated in v1 (see `study/docs/research/open-source-tools.md`).
 * **Signed and notarised macOS app / Windows installer.** The builds are unsigned (see troubleshooting).
 
 ## Independent review
