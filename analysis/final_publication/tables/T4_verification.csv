@@ -1,0 +1,11 @@
+Check,n,Result
+"Foot contacts, Stairs_NP_R1 (left)",4,"errors (frames): 0, 0, 0, 0"
+"Foot contacts, Stairs_STD_R1 (left)",4,"errors (frames): −1, ≤−4, 0, −1"
+"Foot contacts, Stairs_NP_R2 (right)",4,"errors (frames): −1, 0, −1, 0"
+"Foot contacts, Ramp_NP_R1 (right)",3,"errors (frames): ≤−4, −2, −2"
+"Foot contacts, Ramp_STD_R1 (right)",3,"errors (frames): ≤−4, −2, −1"
+"Foot contacts, all checked",18,"median |error| 1 frame (33 ms); ≤ 1 frame 12/18; ≤ 2 frames 15/18; ≥ 4 frames 3/18 (forefoot landing then heel, or foot flat on the ramp)"
+"Steps per descent, front vs side camera",24,"difference (front − side) median +1, range -1 to +4; equal in 10, within ±1 in 19 of 24 (the side view counts only complete stances inside the window)"
+"Pole contact per stance, side vs front camera",79,agreement 97 % where both views tracked the tip; the front view resolved 147 of 151 pole-stances that were unknown in the side view
+Stair and ramp task windows (visual),26,all 13 stair windows run from the top landing to the floor; all 13 ramp windows from the top of the ramp to the same exit point; all stairs step-over-step
+Scale check: stair step height from video,13,"≈ 16 cm per step, consistent with the staircase (validates the thigh + shank scaling)"

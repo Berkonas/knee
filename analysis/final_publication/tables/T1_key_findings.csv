@@ -1,0 +1,13 @@
+Outcome,Evidence,Level walking,Stair descent,Ramp descent
+Cadence,Video (measured),−14 % (9/9) clear,−43 to −39 % (10/10) clear,−29 to −26 % (10/10) clear
+Time to descend,Video (measured),–,+46 to +49 % (10/10) clear,+28 to +35 % (10/10) clear
+Double support per stance,Video (measured),+6 to +8 % (5/9) consistent,+198 to +282 % (10/10) clear,+27 to +55 % (10/10) clear
+Peak knee flexion velocity,Video (measured),−16 to −14 % (9/9) clear,−28 to −23 % (10/10) clear,−48 to −39 % (10/10) clear
+Peak knee flexion in stance,Video (measured),−13 to −11 % (7/9) consistent,−2 to −1 % (6/10) no change,−16 to −5 % (7/10) mixed
+Vastus medialis RMS (intensity),EMG (measured),−15 to −7 % (8/9) consistent,−17 to −11 % (7/10) mixed,−7 to +0 % (1/10) mixed
+Vastus medialis iEMG per descent,EMG × video time,–,+20 to +31 % (5/10) consistent,+22 to +34 % (8/10) consistent
+Triceps RMS,EMG (measured),×9–13 (9/9) clear,×5–7 (10/10) clear,×8–14 (10/10) clear
+Deltoid RMS,EMG (measured),×4–5 (9/9) clear,×2–4 (10/10) clear,×3–6 (10/10) clear
+Peak knee extensor moment,Model (assumed forces),−12 to +15 % (7/9) mixed,−30 to −15 % (10/10) clear,−6 to +12 % (1/10) mixed
+Energy absorbed at the knee per stance,Model (assumed forces),−35 to −22 % (9/9) clear,−32 to −21 % (10/10) clear,−45 to +13 % (4/10) mixed
+Knee extensor impulse per stance,Model (assumed forces),−7 to +26 % (6/9) mixed,+31 to +62 % (9/10) consistent,−25 to +56 % (5/10) mixed

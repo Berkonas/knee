@@ -1,0 +1,105 @@
+# Manifest of the final deliverables
+
+Run ID: **e4e8f945c4283034** (SHA-256 over the 20 result CSVs in `data/`; see `code/manifest.py`).
+Written: 2026-12-06 02:56 CST.
+
+Verify on any machine: `shasum -a 256 <file>` (macOS) or `sha256sum <file>` and compare with the table.
+Pose caches (`data/pose/`) and intermediate caches (`data/.cache/`) are not listed.
+
+| File | Bytes | SHA-256 |
+|---|---|---|
+| `LIMITATIONS.md` | 3,813 | `2da775a4d13e57e49a808365aadd535af437376345c7aaf72a7b68103fccf9fa` |
+| `MARKETING_SUMMARY.md` | 2,396 | `d2fbb647e1a87714d49fbceb74eb1df8067653a5caaf3a6eda5af4e1855863cd` |
+| `METHODOLOGY.md` | 18,777 | `fc3adfa47548e3f4a283c195ea20f169205473fa622e427b71857e304f8ee27e` |
+| `README.md` | 8,615 | `cb13077654024b96f4b0dcc363a8f12397417dfc716ad0cdb5f48c3c14425c84` |
+| `REFERENCES.md` | 6,915 | `eb84c54aa96c77c30f876be3c3ed594a601bf2e618a7f26e6ae9ef8b457283d1` |
+| `REPORT_REVIEW.md` | 7,927 | `afa967516a7049f7f51788dc4950a5747131cd13a57a1991e282ea056536c82a` |
+| `RESULTS.md` | 18,691 | `6b33490376572c0df2f4f9255becaf4dc92722463f40161de514f1d4f5fc0b31` |
+| `TrailBuddy_Final_Results.xlsx` | 2,790,397 | `a2a1febafa74161e399e2fb16f2c1e1fd93ebf4d591084b9ca675eae4e4bcc55` |
+| `VERIFICATION.md` | 21,535 | `482abd9b7ad225db14319b3ddcdc0db77b7d7153fa7fedfa1e9de7204e7e6551` |
+| `code/assemble.py` | 13,628 | `850923e3da9711dd1b276187c61cc333d6c72a910868dd77726c1ad19f389696` |
+| `code/calibration.py` | 6,925 | `672bf67dbe34f8a149c395a14f15df561540ea122dbcc3c3efda49d60a4584c9` |
+| `code/config.py` | 12,945 | `dde89966d1d3e6c2303e2a6b5f2233d21bd385a0ef07d1d747eccac207b8f227` |
+| `code/curves.py` | 3,734 | `0db8bd39103081670c1bc7d591e944419094e517efe8ef9a1bb725e23472410e` |
+| `code/emg_analysis.py` | 9,173 | `bf22003e155aefbc979bc8c4f8f595784add1bee28f5262cb69a0c8e50ddaf4e` |
+| `code/emg_io.py` | 6,155 | `8ccc77a652346df1b1b5166ef20703b58b70e5c9b7c1a059bbeba8c65fa8b8cd` |
+| `code/emg_metrics.py` | 13,716 | `1fb02087002c7af78312e94dd7696356c6f059bb82a7f5574479fdde706891e1` |
+| `code/emg_processing.py` | 5,745 | `78fec843b1865829b514f844351d14b974f62f0684bdffd9adeba19ce23ddb50` |
+| `code/emg_quality.py` | 4,623 | `e39f2cfc388ec6588d2006de45b0e9c94f659dd71e13a37fcf536c3a2791c197` |
+| `code/emg_windows.py` | 5,647 | `2458986257398f54ed76bdcc3d3ad8215e58d8e1aacc32ea786d81e3f5bb47a7` |
+| `code/figures_final.py` | 25,448 | `674c2c5d13912b46af91b7c466f8fdb9171ca89a8b4b7b8f7402e050e9dd181f` |
+| `code/flat_sync.py` | 4,971 | `249afe36db841adbf180f814c73a56b0f8a6981de69bcc2a895b636d62536022` |
+| `code/front_view.py` | 9,378 | `225a9cf2a8518116ced061816e2da3e8438794ec96698389d670912a609e5a2e` |
+| `code/integrated_analysis.py` | 7,659 | `8eaed3e6fd0efc8e1ecc212b2f38b3b38a5def2b156b65cea2d0d82a8b08debd` |
+| `code/knee_model.py` | 19,916 | `e43648d95d1e82b3b9affab60c41c33c6b062113a369f344642bc271eed03364` |
+| `code/manifest.py` | 2,083 | `3933770ee920373a8c52ccda59b0152282f3011a3b355cd9c1ef242454303553` |
+| `code/mechanics.py` | 12,933 | `0e876bce8719f62a3ace825bf2785c4e1a49705717ee73e590372af4fe6b45ce` |
+| `code/methodology_final.py` | 24,036 | `0687f17d3514a29e15aa38e042119bf4cdc4a8ec294ef20aaa6ea16eea7598a4` |
+| `code/presentation.py` | 8,241 | `3cd93dd05d8f21d7b63ed1e05132a0309b340a14c4d1864d388591ada9326792` |
+| `code/run_analysis.py` | 7,181 | `2302ac7c4e7cad6fd2fd86c931214042fb2092857ce0ac23718284a168bcbf60` |
+| `code/run_emg_windows.py` | 3,770 | `6f22615cdf3ffb459347920da494334f48e538d9fd4222c57493f25bb6962c54` |
+| `code/stats_descriptive.py` | 4,824 | `6a7bae9d07268f3ed1a78a72ca051473b64d2d57e2cece5c11ef43a8d74f4ac0` |
+| `code/style.py` | 6,142 | `431c0e463f9391d024ae78b401ceeac729e2a32e47fc8884c4a97ae829c41a39` |
+| `code/summary.py` | 3,987 | `437416e1eba3ab21774790c25eadca4a841683d7c90954bfdb72fef02cde61f8` |
+| `code/synchronization.py` | 15,013 | `bdbabc7281f10f3c279395fa9f90585b22488233d46b31749889b1807fc2fc1d` |
+| `code/tables_final.py` | 22,983 | `7d22efbf37bee3415a8449e2bd6bcff8f6cae305d8c0a2dacf6235d96271a055` |
+| `code/track_front.py` | 1,644 | `1ea3b7427681a29b5403672371385700f072cb289bbc627e4bcead389aa90149` |
+| `code/verification_checks.py` | 17,611 | `0014faea4aa0591d7ffb105b82363028407e633a6633f33423a2d817a94b174f` |
+| `code/video_analysis.py` | 39,196 | `19cad8040d39aadf4c71f035dc8f56f500072c8aefdcf0c6f20a80aad2d5182e` |
+| `data/calibration_results.csv` | 2,816 | `947c92f5134264edf587bc5df78ae78c2f5830e302ee1c8b316ef3b85f7b7836` |
+| `data/condition_summary.csv` | 84,985 | `48c4cc34cc1ca788fb3694bbc4c17c2760660b0da50f455af215e1c0c20b79b6` |
+| `data/emg_video_correlations.csv` | 1,368 | `e0f862118330ffcdeba8346ad843dc5a38acaf2cabf0b1f1631db063906c6b4e` |
+| `data/emg_windows.csv` | 474,831 | `60e396e71a37a0e47ccd679addd8a04cf56d35aee869914c7158e750047a0fa5` |
+| `data/front_view.csv` | 3,563 | `4eba09c77e15b0e7f7c52efc91a4315799d58de1eacbb199be1c1cb38bdffc6b` |
+| `data/leave_one_out.csv` | 9,507 | `4531c9e14b120fb5de4260ebfa9e48eb8e2536807413d199c114d179558d176d` |
+| `data/model_scenarios.csv` | 88,705 | `9c2dcd6f004f787d18a31723fb7692254112db47536ee23c110005d97d005c9a` |
+| `data/model_sensitivity.csv` | 5,381 | `f0c4428326709d3b0292f0e24ffd6714201af12225f1289c94ed8700176ed6ab` |
+| `data/mvc.csv` | 1,643 | `71c11b460ac3bbe1e9690b8d63e36111fc640ac4a972041c6279e07156ba5b17` |
+| `data/pole_timing_front.csv` | 22,532 | `278d22c69fe5146a54e05a3f736b04c9f2d1097f595e49e10031f5e6bb3e88f5` |
+| `data/pole_tracking.csv` | 2,311 | `e68ea8340daa7a68d90c02db89025689cce4c76a3c059639eaa7d6d3fe64ee88` |
+| `data/stances.csv` | 3,339,756 | `79ac9ead9f1a1c8bf7be0894eebdc06f65cd6670ade93dfa178bb1b1580f498a` |
+| `data/sync_level_walking.csv` | 3,577 | `05eec677498af3d5760f2a4694d6af7bf078b3b3e71659dcfe59c4bc7be6c500` |
+| `data/synchronization.csv` | 12,347 | `f2b7782da2624bf947406e75a9ecd3e26d96bec29aeff988f96f697f856d6b16` |
+| `data/traverses.csv` | 8,236 | `6ba16dadaca6ee132f2ef2e5b2d42cf382bc5463820c40ad1209a4b67ab064be` |
+| `data/trial_manifest.csv` | 11,799 | `c683f63a3e1da33a46a5be4b07faf9fdbda9c482817e3b84df46a6d80958fd03` |
+| `data/trial_order_check.csv` | 2,206 | `64115f749047a63ec3cbfbde9d5c14a6a1a0bc0ef2a3af5ffc7fdd273d04b3d4` |
+| `data/trial_results.csv` | 47,653 | `880438bcbc9aa119296f31556f146ece42532b7aeb96a51c8f292dd95fbf3e41` |
+| `data/verification_checks.csv` | 28,869 | `86f3b182cae1c8e54e525b8b678ead09b4c1cc0f6eb2596a102862c155600e2b` |
+| `data/video_manifest.csv` | 10,123 | `66356dd9e603b390f454a1dd3d181d5a6935e2b07389726606bdbac2fff1ed12` |
+| `figures/figure_captions.md` | 13,037 | `5fcfc5f899de5d5f970ad008d019fbf8588a728f46ec84774a505448a82166a1` |
+| `figures/methodology/M01_video_measurement.png` | 2,094,438 | `30b7de095f5bf9822d36258aa04c16a631339f11470881ccdb74251b50279a71` |
+| `figures/methodology/M02_EMG_pipeline.png` | 814,851 | `f900f2af7dda09c8a45ae57e8adf32a6e51f4d6fc35d953e0a410b108c6aea7c` |
+| `figures/methodology/M03_knee_free_body_diagram.png` | 332,468 | `249a519cec4165dd6e1fea61cedb65112e2491637388aeb41ed6157a25b2484e` |
+| `figures/methodology/M04_upper_limb_free_body_diagram.png` | 170,680 | `d639d8b2c3ffe8fdc3bd740cbe6c46f1856fe8b0a852f1b5ba1028b95bea57ce` |
+| `figures/methodology/M05_emg_video_agreement.png` | 489,440 | `89803941de7a0631f704fd7fef9271cdc65dcdaa6939ee1207359dd8294a0c67` |
+| `figures/methodology/M06_synchronised_EMG_video.png` | 623,911 | `18e706d1a101dbedd1be299042a55645cb6f0d21a40ace1c890a605b054d92f2` |
+| `figures/presentation/P1_pole_support.png` | 465,138 | `d3efc54611f03fea228da36cb107052894af5bac4365a698eb981c75b09c625c` |
+| `figures/presentation/P2_descent_strategy.png` | 559,532 | `1ae74be786ab9a1001fd38dc09b57fb9f95054725ffa87213ecc2cd168e078ee` |
+| `figures/presentation/P3_quadriceps.png` | 520,073 | `5a553dea30426f31c5969e3df777a9b097ba70de3a4a526b7e9ad4e8c276b455` |
+| `figures/presentation/P4_arm_muscles.png` | 485,084 | `15c61f1cf5d1498e8eb2614891c09b6eeffe9e297d35e6b8d4045dcc0222146f` |
+| `figures/presentation/P5_knee_model.png` | 454,172 | `8f62e1ff338fe343d8dd78b3b608c36765126449b20dbbf1bd86893ebebc143d` |
+| `figures/results/Fig01_pole_force_calibration.png` | 364,828 | `304ab16a9f2eadfb1e8f8e787e57acf336052375e9c82917f9f0872061517e48` |
+| `figures/results/Fig02_movement_strategy.png` | 447,100 | `5e11b65a20f79cd8509d681afcf9cc6ee7705e693bb8844e8e47b230c61b3ebc` |
+| `figures/results/Fig03_knee_kinematics.png` | 766,941 | `40ba7d57d629fae79ed26f404523011132208e2c80d2a37c5698d2c5b3356109` |
+| `figures/results/Fig04_quadriceps_activity.png` | 364,058 | `8e8c71fa1a9bd27caab935851bd01cbe2c580705487fa50d87cf0685a960be71` |
+| `figures/results/Fig05_average_vs_cumulative_quadriceps.png` | 264,379 | `4cf52e6c8223a69188bf286c6e78d130aff7ae17575eee8c7fef7620fa8150a5` |
+| `figures/results/Fig06_upper_extremity_activity.png` | 519,378 | `0cd29ec1ece9b9a0fbb54d924aafebe1f853e880f8d8f5752af475a8f7265bbe` |
+| `figures/results/Fig07_knee_mechanical_demand.png` | 424,624 | `2278ea51eca8dadf332bdce1ea740f9ee3cd8e816daca3c64bcea8d515309555` |
+| `figures/results/Fig08_pole_length_upper_limb.png` | 428,016 | `bdcc9f458134c4a749bc9fc7be54f6d3a0fd18d1f7937148ad92754f5bf71488` |
+| `figures/results/Fig09_knee_benefit_vs_arm_cost.png` | 421,525 | `6cf23e3a374379bbdff6e94cf6cda3c7f68c3ed52ec2c7204355e23ee97f61e8` |
+| `figures/results/Fig10_model_sensitivity.png` | 428,407 | `1d8f1a19aeeaba68eb816eceafa7cdc4c55d8287d43742524e7b52bab366963e` |
+| `tables/T1_key_findings.csv` | 1,520 | `0cb64b56ddb634faa06c808ac52a62a86d34ea6e494e7bd4f0d3db59f6233c97` |
+| `tables/T1_key_findings.png` | 745,536 | `a458807a2b65cdae98e0003a29939eb1cf0413471975e9f8c03d0d6af395e1f7` |
+| `tables/T2_data_inventory.csv` | 3,013 | `c1904834bfd5d608bc48d0dfc00db490c7ae99d872a6dea3d1ddc7cccc3bb09e` |
+| `tables/T2_data_inventory.png` | 1,537,238 | `f5aa94f9e3c960cf243c1f0a6d47f0506ef8fecc674836f2d9da58bb0689e82d` |
+| `tables/T3_calibration.csv` | 790 | `8b0276bd54d786cf4b4c6c863104eedb4e8ffc64435954d6cf19634581536aad` |
+| `tables/T3_calibration.png` | 417,371 | `918a61e7c83201cf57b21291035c6f6b2c9daa955e6d1ed09e73af0b268a323f` |
+| `tables/T4_verification.csv` | 1,289 | `47d7f12162072aae6e1750b3393ed6b1c13804b5a07a47a0377d88d941b6a67e` |
+| `tables/T4_verification.png` | 570,908 | `e1c63e009a9cce802d0cbdae2db8eb9c896a564f54acb2a61731f2af287ebad5` |
+| `tables/T5_synchronisation.csv` | 2,476 | `923bb2d5e9e1abb58e1144a11a546b2477b305f75f7a2af5f6d8be7ceef72889` |
+| `tables/T5_synchronisation.png` | 1,264,799 | `6693931c91533d479b6e6f10be5499022b49551df014f152ca39884a444f4660` |
+| `tables/T6_EMG_quality_MVC.csv` | 1,790 | `709f2d63d7923d41ee19fa36cadfbc1b9e61961e4b845b78fa7675856af2bb67` |
+| `tables/T6_EMG_quality_MVC.png` | 838,986 | `3ff7810258476c40d779fa43e738228a37d75a534237d184425712e5b474f6a2` |
+| `tables/T7_model_inputs.csv` | 1,324 | `062d49fbba6a503ff97d2ea352e2746ec220f88629b820b2e59aa4f2f8a13e5c` |
+| `tables/T7_model_inputs.png` | 651,510 | `212b87dabd924deb2d17a4296a3a74dfab4dd0cd923e1864d01831631a8dfb29` |
+| `tables/table_captions.md` | 3,321 | `96e58f9a5160e5130bb1166dee365f90db2b1ceed299cdca1bb9a56314378791` |

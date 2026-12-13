@@ -1,0 +1,39 @@
+Trial,Offset (s),Uncertainty (± s),Confidence,Method
+Flat_NP_R1,44.09,0.5,low,whole repetition: methods disagree or traverses inconsistent
+Flat_NP_R2,88.62,0.5,low,whole repetition: methods disagree or traverses inconsistent
+Flat_NP_R3,131.46,0.5,low,whole repetition: methods disagree or traverses inconsistent
+Flat_SHORT_R1,46.02,0.5,low,whole repetition: methods disagree or traverses inconsistent
+Flat_SHORT_R2,90.55,0.5,low,whole repetition: methods disagree or traverses inconsistent
+Flat_SHORT_R3,134.97,0.5,low,whole repetition: methods disagree or traverses inconsistent
+Flat_STD_R1,69.19,0.5,low,whole repetition: methods disagree or traverses inconsistent
+Flat_STD_R2,124.07,0.5,low,whole repetition: methods disagree or traverses inconsistent
+Flat_STD_R3,173.07,0.5,low,whole repetition: methods disagree or traverses inconsistent
+Flat_TALL_R1,65.38,0.05,moderate,whole repetition: foot impacts + thigh rotation agree; per-t
+Flat_TALL_R2,109.56,0.5,low,whole repetition: methods disagree or traverses inconsistent
+Flat_TALL_R3,151.9,0.5,low,whole repetition: methods disagree or traverses inconsistent
+Ramp_NP_R1,23.65,0.5,low,movement onset only
+Ramp_NP_R2,12.92,0.5,low,movement onset only
+Ramp_NP_R3,20.28,0.5,low,movement onset only
+Ramp_SHORT_R1,41.97,0.5,low,movement onset only
+Ramp_SHORT_R2,21.4,0.5,low,movement onset only
+Ramp_SHORT_R3,20.22,0.5,low,movement onset only
+Ramp_STD_R1,14.92,0.05,moderate,onset + refined (thigh rotation and foot impacts agree)
+Ramp_STD_R2,18.17,0.5,low,movement onset only
+Ramp_STD_R3,13.27,0.5,low,movement onset only
+Ramp_TALL_R1,22.44,0.5,low,movement onset only
+Ramp_TALL_R2,20.9,0.5,low,movement onset only
+Ramp_TALL_R3,24.58,0.5,low,movement onset only
+Ramp_TALL_R4,22.43,0.05,moderate,onset + refined (thigh rotation and foot impacts agree)
+Stairs_NP_R1,31.99,0.06,moderate,onset + refined (thigh rotation and foot impacts agree)
+Stairs_NP_R2,17.78,0.5,low,movement onset only
+Stairs_NP_R3,18.65,0.5,low,movement onset only
+Stairs_SHORT_R1,45.52,0.5,low,movement onset only
+Stairs_SHORT_R2,23.81,0.5,low,movement onset only
+Stairs_SHORT_R3,22.06,0.5,low,movement onset only
+Stairs_SHORT_R4,20.84,0.5,low,movement onset only
+Stairs_STD_R1,18.62,0.5,low,movement onset only
+Stairs_STD_R2,19.15,0.5,low,movement onset only
+Stairs_STD_R3,20.98,0.5,low,movement onset only
+Stairs_TALL_R1,19.32,0.5,low,movement onset only
+Stairs_TALL_R2,21.59,0.5,low,movement onset only
+Stairs_TALL_R3,19.49,0.5,low,movement onset only

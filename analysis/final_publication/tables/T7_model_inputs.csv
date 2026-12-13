@@ -1,0 +1,15 @@
+Input,Status,Source / values
+"Knee, hip, ankle, heel, toe positions",measured,"side video, RTMPose, scaled by thigh + shank length"
+Knee flexion angle and velocity,measured,side video
+"Foot contact timing (stance, double support)",measured,side video; checked manually (T4)
+Whole-body centre of mass (COM),estimated,video landmarks + Winter segment masses
+Pole direction,measured,"pole tip to hand, side video"
+Pole contact timing,measured / unknown,"side video, front video for the far pole; level walking unknown"
+Body mass,"measured, conflicting",57 kg workbook (nominal) vs 63 kg scale reading (variant)
+Pole force magnitude,assumed,"0, 5, 10 (nominal), 15 % BW per planted pole; static scale tests gave 9–35 % BW (T3)"
+Load share between the legs in double support,assumed,"equilibrium/COM lever rule (nominal); linear, cosine, full stance (variants)"
+Ground-force direction,assumed,through the COM (nominal) or vertical
+Centre of pressure on the foot,assumed,mid-foot on stairs; heel-to-toe roll-over on level/ramp; 30 % and 70 % of foot length (variants)
+Body acceleration,assumed zero,quasi-static; m(g + a_COM) as variant
+Patellar-tendon moment arm,assumed,4.5 cm (3.5–5.5 cm); converts moment to an equivalent force
+Segment weights and inertia of the leg,neglected,small next to the body-weight term in stance

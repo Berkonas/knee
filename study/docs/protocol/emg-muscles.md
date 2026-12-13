@@ -183,7 +183,7 @@ Same for every muscle:
 
 ## 7. Signal processing
 
-Implemented in [`analysis/emg_processing.py`](../../../analysis/emg_processing.py):
+Implemented in [`analysis/final_publication/code/emg_processing.py`](../../../analysis/final_publication/code/emg_processing.py):
 
 | Step | Setting | Why |
 |---|---|---|
@@ -207,7 +207,7 @@ sensor; only the ones on the tested muscles carry signal.
 
 | MVC test (file names) | Trials | Sensors and sites |
 |---|---|---|
-| Knee extension (`P011/2/3Vastus lateralis.csv`) | 3 | **s11 = vastus lateralis.** Sensors 9, 10 and 12 also carried signal but are not in the notes; ignored. |
+| Knee extension (`P01_1/2/3Vastus lateralis.csv`) | 3 | **s11 = vastus lateralis.** Sensors 9, 10 and 12 also carried signal but are not in the notes; ignored. |
 | Plantar flexion (`P01_Gas_T1–T3.csv`) | 3 | **s14 = gastrocnemius medial**, s9 = gastrocnemius lateral |
 | Elbow extension, push-down (`P01_Bicep_Tricep_Pushdown_T1–T2.csv`) | 2 (T2 empty) | **s14 = triceps lateral**, s9 = triceps medial, s12 = biceps medial, s11 = biceps lateral |
 | Elbow flexion, push-up (`P01_Bicep_Tricep_Pushup_T1–T2.csv`) | 2 | same four arm sites; used for the biceps MVCs |
@@ -218,7 +218,7 @@ sensor; only the ones on the tested muscles carry signal.
 
 ## 9. P01 MVC results and data-quality notes
 
-From the last run of `analysis/emg_processing.py` (2026-12-01, SciPy filter). Values are 500 ms RMS in µV.
+From the run of the former `analysis/emg_processing.py` (2026-12-01, SciPy filter); current values: `analysis/final_publication/tables/T2_EMG_quality_MVC.csv`. Values are 500 ms RMS in µV.
 Full table and figures: `analysis/results/emg/P01/` (Table 1, Fig 1 derivation, Fig 2 overview).
 
 | Ch | Muscle | Sensor | Rest | T1 | T2 | T3 | **MVC** | Best-two diff | SNR | Status |
@@ -271,7 +271,7 @@ rerun the script in the project environment so the sheet and the figures match.
   pole force. Pick the arm muscle with the highest R² (≥ 0.8 good, 0.5–0.8 fair, below 0.5 do not use); default
   triceps. Leg muscles often have slope ≈ 0 or negative, because pushing on the poles unloads the legs. Static
   pushing on a scale is not dynamic walking, so treat the estimate as relative. Implemented in
-  [`analysis/legacy/workbook_analysis.py`](../../../analysis/legacy/workbook_analysis.py).
+  [`analysis/final_publication/code/calibration.py`](../../../analysis/final_publication/code/calibration.py).
 
 ## 11. References
 

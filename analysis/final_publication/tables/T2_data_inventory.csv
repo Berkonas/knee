@@ -1,0 +1,39 @@
+Trial,Side video,Front video,Status,Kinematics,EMG task window,EMG stance phases,Knee model,Pole timing known (%),Front view
+Flat_NP_R1,IMG_1937,IMG_7963,analysed,yes,yes,no (sync ±0.5 s),yes,–,–
+Flat_NP_R2,IMG_1937,IMG_7963,analysed,yes,yes,no (sync ±0.5 s),yes,–,–
+Flat_NP_R3,IMG_1937,IMG_7963,analysed,yes,yes,no (sync ±0.5 s),yes,–,–
+Flat_SHORT_R1,IMG_1939,IMG_7965,analysed,yes,yes,no (sync ±0.5 s),yes,0,–
+Flat_SHORT_R2,IMG_1939,IMG_7965,analysed,yes,yes,no (sync ±0.5 s),yes,0,–
+Flat_SHORT_R3,IMG_1939,IMG_7965,analysed,yes,yes,no (sync ±0.5 s),yes,17,–
+Flat_STD_R1,IMG_1936,IMG_7962,analysed,yes,yes,no (sync ±0.5 s),yes,0,–
+Flat_STD_R2,IMG_1936,IMG_7962,analysed,yes,yes,no (sync ±0.5 s),yes,0,–
+Flat_STD_R3,IMG_1936,IMG_7962,analysed,yes,yes,no (sync ±0.5 s),yes,0,–
+Flat_TALL_R1,IMG_1938,IMG_7964,analysed,yes,yes,yes,yes,0,–
+Flat_TALL_R2,IMG_1938,IMG_7964,analysed,yes,yes,no (sync ±0.5 s),yes,0,–
+Flat_TALL_R3,IMG_1938,IMG_7964,analysed,yes,yes,no (sync ±0.5 s),yes,0,–
+Ramp_NP_R1,IMG_1991,IMG_8003,analysed,yes,yes,no (sync ±0.5 s),yes,–,yes
+Ramp_NP_R2,IMG_1993,IMG_8004,analysed,yes,yes,no (sync ±0.5 s),yes,–,yes
+Ramp_NP_R3,IMG_1994,IMG_8005,analysed,yes,yes,no (sync ±0.5 s),yes,–,yes
+Ramp_SHORT_R1,IMG_1995,IMG_8006,analysed,yes,yes,no (sync ±0.5 s),yes,100,yes
+Ramp_SHORT_R2,IMG_1996,IMG_8007,analysed,yes,yes,no (sync ±0.5 s),yes,100,yes
+Ramp_SHORT_R3,IMG_1997,IMG_8008,analysed,yes,yes,no (sync ±0.5 s),yes,100,yes
+Ramp_STD_R1,IMG_1998,IMG_8009,analysed,yes,yes,yes,yes,100,yes
+Ramp_STD_R2,IMG_1999,IMG_8010,analysed,yes,yes,no (sync ±0.5 s),yes,100,yes
+Ramp_STD_R3,IMG_2001,IMG_8011,analysed,yes,yes,no (sync ±0.5 s),yes,100,yes
+Ramp_TALL_R1,IMG_2002,IMG_8012,analysed,yes,yes,no (sync ±0.5 s),yes,100,yes
+Ramp_TALL_R2,IMG_2003,IMG_8013,analysed,yes,yes,no (sync ±0.5 s),yes,100,yes
+Ramp_TALL_R3,IMG_2004,IMG_8014,analysed,yes,yes,no (sync ±0.5 s),yes,100,yes
+Ramp_TALL_R4,IMG_2005,IMG_8015,analysed,yes,yes,yes,yes,83,yes
+Stairs_NP_R1,IMG_1977,IMG_7988,analysed,yes,yes,yes,yes,–,yes
+Stairs_NP_R2,IMG_1978,–,analysed,yes,yes,no (sync ±0.5 s),yes,–,–
+Stairs_NP_R3,IMG_1979,IMG_7990,analysed,yes,yes,no (sync ±0.5 s),yes,–,yes
+Stairs_SHORT_R1,IMG_1987,IMG_7997,analysed,yes,yes,no (sync ±0.5 s),yes,100,yes
+Stairs_SHORT_R2,IMG_1989,IMG_7999,analysed,yes,yes,no (sync ±0.5 s),yes,100,yes
+Stairs_SHORT_R3,IMG_1988,IMG_7998,analysed,yes,yes,no (sync ±0.5 s),yes,100,yes
+Stairs_SHORT_R4,IMG_1990,IMG_8001,analysed,yes,yes,no (sync ±0.5 s),yes,100,yes
+Stairs_STD_R1,IMG_1980,IMG_7991,analysed,yes,yes,no (sync ±0.5 s),yes,100,yes
+Stairs_STD_R2,IMG_1981,–,analysed,yes,yes,no (sync ±0.5 s),yes,50,–
+Stairs_STD_R3,IMG_1982,IMG_7993,analysed,yes,yes,no (sync ±0.5 s),yes,100,yes
+Stairs_TALL_R1,IMG_1984,IMG_7994,analysed,yes,yes,no (sync ±0.5 s),yes,100,yes
+Stairs_TALL_R2,IMG_1985,IMG_7995,analysed,yes,yes,no (sync ±0.5 s),yes,100,yes
+Stairs_TALL_R3,IMG_1986,IMG_7996,analysed,yes,yes,no (sync ±0.5 s),yes,100,yes

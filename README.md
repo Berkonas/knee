@@ -6,7 +6,7 @@ Our biomechanics class project: do **trekking poles reduce knee loading during d
 pole length works best, and does the load shift to the **arms and shoulders**? One participant (P01),
 three terrains (flat, ramp, stairs), four pole conditions (no poles, standard, −5 cm, +5 cm), video + surface EMG.
 
-> **Writing the report?** Start with the [report guide](study/docs/report/README.md) (sections 1–5 due Friday 12/4).
+> **Results:** the full analysis, findings and figures are in [analysis/final_publication](analysis/final_publication/README.md).
 
 ## The three folders
 
@@ -23,26 +23,27 @@ knee/
 | Folder | Open this first | What's inside |
 |---|---|---|
 | [`app/`](app/) | [app/README.md](app/README.md) | App source (`src/`), tests, packaging and install scripts, icons, app documentation (`docs/`: user guide, methods, calculation audit, validation report, developer guide). Local only: `models/`, `build/`, `dist/`, `logs/`. |
-| [`study/`](study/) | [study/README.md](study/README.md) | `TrailBuddy_Testing_SOP.xlsx` (P01 tab), `docs/protocol` (SOP, equipment, EMG muscles), `docs/report` (report guide), `docs/research` (literature, reference values, research questions), `docs/project` (brief, original protocol). Local only: `emg/`, `videos/`, `app_studies/`, `archive/`. |
-| [`analysis/`](analysis/) | [analysis/README.md](analysis/README.md) | `emg_processing.py` (working), `make_figures.py` (placeholder), `legacy/workbook_analysis.py` (parked). Outputs go to `analysis/results/` (local only). |
+| [`study/`](study/) | [study/README.md](study/README.md) | `TrailBuddy_Testing_SOP.xlsx` (participant tab), `docs/protocol` (SOP, equipment, EMG muscles), `docs/report` (report guide), `docs/research` (literature, reference values, research questions), `docs/project` (brief, original protocol). Local only: `videos/`, `app_studies/`, `archive/`. |
+| [`analysis/`](analysis/) | [analysis/README.md](analysis/README.md) | `final_publication/`: the complete EMG + video + model analysis (`code/run_analysis.py`), results docs, figures and tables. Raw EMG and videos stay local. |
 
 ## Quick start
 
 ```bash
 cd app && uv sync --extra dev && cd ..                       # one-time: Python environment (app/.venv)
 uv run --project app python -m trailbuddy                     # start the app
-uv run --project app python analysis/emg_processing.py        # P01's EMG → tables, figures, workbook
-uv run --project app python analysis/legacy/workbook_analysis.py
-uv run --project app python analysis/make_figures.py
+cd analysis/final_publication/code && uv run --project ../../../app python run_analysis.py   # full analysis
 ```
 
 The app can also be installed as a ready-made program; see [app/README.md](app/README.md).
 
-## Privacy
+## Data
 
-The repository is public. Participant data stay on the local machine and are ignored by git: the testing workbook
-(it holds body measurements), EMG exports, videos (they contain GPS metadata), app study folders and generated
-results. Use participant codes in anything committed.
+This public repository holds code, documentation, figures and summary tables only. No participant data are
+committed: the testing workbook (body measurements), raw EMG exports, videos (they carry GPS metadata), pose
+caches, app study folders and the named final report are ignored by git. The study dataset is archived offline
+by the project owner and is not distributed. To run the analysis on your own recordings, place them in the
+folders described in [study/README.md](study/README.md) and [analysis/README.md](analysis/README.md); the
+pose models are downloaded by the app on first run. Use participant codes (P01, P02, ...) in anything you commit.
 
 ## Licence
 

@@ -32,3 +32,10 @@ study/*
 # analysis/: generated tables and figures stay local
 analysis/results/*
 !analysis/results/README.md
+
+# analysis/final_publication: participant-level data, caches and the video frame stay local until the
+# participant's consent to publish is confirmed (code, docs, figures and tables are committed)
+analysis/final_publication/data/
+analysis/final_publication/TrailBuddy_Final_Results.xlsx
+analysis/final_publication/figures/methodology/M01_video_measurement.png
+analysis/final_publication/TrailBuddy_Final_Report.docx

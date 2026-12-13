@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased – final integrated analysis (2026-12-06)
+
+- New `analysis/final_publication/`: one pipeline for EMG, side/front video (participant-seeded RTMPose pose and pole tracking via the app core), video-EMG and camera synchronisation, pole-force calibration, knee and upper-limb model with sensitivity analysis, 10 results figures, methodology and presentation figures, tables (PNG + CSV) and one Excel workbook, plus RESULTS / METHODOLOGY / LIMITATIONS / MARKETING_SUMMARY / REFERENCES / REPORT_REVIEW.
+- Removed the superseded scripts and their outputs: `analysis/emg_processing.py`, `make_figures.py`, `legacy/`, `emg_walking_analysis.py`, `emg_walking_figures.py`, `emg_ext/`, `run_emg_extended.py`, `results/figures/`, `results/legacy_analysis/`, `results/emg/P01/walking_analysis*/` and the old Table 1 / Fig 1–2 files.
+- `study/emg/P01/` removed: its files were byte-identical to `analysis/results/emg/P01/P01_EMG_11_20_2026/CSV/`, except the three vastus lateralis MVC exports, which were moved there. The 10 zero-byte `.hpf` placeholders in that session folder were deleted (the originals are in `EMGworks/`, where the Rep_1 pushdown `.hpf` now also lives).
+- Removed caches, `.DS_Store` files, `app/build/` and old logs.
+
 ## Unreleased – repository reorganisation (2026-12-01)
 
 - New layout: (a) the app in `src/trailbuddy/`; (b) `analysis/emg_processing.py` (was `EMG Data Collections/emg_baselines.py`); (c) `analysis/make_figures.py` placeholder for the publication figures; the workbook's calibration-model and analysis tabs parked as `analysis/legacy/workbook_analysis.py`.

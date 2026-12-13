@@ -1,7 +1,7 @@
 # study/: the experiment
 
 Everything about the TrailBuddy experiment itself: the testing workbook, the protocol and report READMEs, and
-P01's (P01) raw data.
+P01's raw data.
 
 ```
 study/
@@ -14,7 +14,7 @@ study/
 │   └── project/                        summary of the course brief, original protocol drafts
 │
 │   ── local only (ignored by git: participant data, public repo) ──
-├── TrailBuddy_Testing_SOP.xlsx         participant data sheet: P01 tab only
+├── TrailBuddy_Testing_SOP.xlsx         participant data sheet: participant (P01) tab only
 ├── emg/P01/                       raw Delsys Trigno CSV exports (MVC tests)
 ├── videos/                             phone recordings (IMG_*.mov; contain GPS metadata)
 ├── app_studies/                        TrailBuddy Analyzer study folders (CREATE_2026-11-16) and tracking cache
@@ -23,15 +23,15 @@ study/
 
 Keep a backup of the local-only files elsewhere (shared drive / project folder).
 
-## The workbook (P01 tab)
+## The workbook (participant tab)
 
 1. Participant info and body measurements, plus walking distances for speed (cells N5:P8).
-2. MVC: resting RMS and trial peaks per channel (filled by `analysis/emg_processing.py`).
+2. MVC: resting RMS and trial peaks per channel (computed by `analysis/final_publication/code/`).
 3. Pole-push calibration: Rest / Light / Medium / Strong × 3, scale readings and EMG RMS.
 4. Trial log: 45 trials in run order, EMG, app outputs and validity.
 
 The SOP, Equipment & Setup, EMG Muscles, Calibration Model and Analysis tabs were removed on 2026-12-01. Their
-content is in [docs/protocol/](docs/protocol/) and [analysis/legacy/](../analysis/legacy/). The baseline-jumps
+content is in [docs/protocol/](docs/protocol/) and [analysis/final_publication/](../analysis/final_publication/). The baseline-jumps
 section and the Berk and Richard tabs were dropped because the study now tests one participant.
 
 ## Opening the pilot study in the app

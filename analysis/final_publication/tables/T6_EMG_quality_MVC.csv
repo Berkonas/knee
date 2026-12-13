@@ -1,0 +1,21 @@
+Muscle,Session,Usable files,Noise floor (µV),Excluded because,MVC (µV),MVC usable for %MVC
+VM,2026-12-02,18/18,1.5,–,25 (2026-12-02),no: best two trials differ by 16 %; locomotion envelope reaches 129 % of MVC
+BF,2026-12-02,18/18,1.6,–,194 (2026-12-02),no: best two trials differ by 36 %
+VL,2026-12-02,18/18,1.5,–,67 (2026-11-20),no: best two trials differ by 11 %; different session from locomotion
+TRI,2026-12-02,18/18,2.3,–,124 (2026-11-20),no: one usable trial; different session from locomotion
+BBM,2026-12-02,18/18,3.1,–,298 (2026-11-20),no: different session from locomotion
+BBL,2026-12-02,18/18,3.2,–,317 (2026-11-20),no: different session from locomotion
+DEL,2026-12-02,18/18,3.0,–,245 (2026-11-20),no: best two trials differ by 13 %; different session from locomotion
+UT,2026-12-02,18/18,3.9,–,302 (2026-12-02),no: one usable trial
+CP,2026-12-02,18/18,3.6,–,–,–
+MK,2026-12-02,1/18,264.4,saturated,–,–
+VM,2026-12-04,26/26,2.3,–,25 (2026-12-02),no: best two trials differ by 16 %; locomotion envelope reaches 129 % of MVC
+BF,2026-12-04,0/26,123.2,saturated,194 (2026-12-02),no: best two trials differ by 36 %
+VL,2026-12-04,5/26,0.1,no signal,67 (2026-11-20),no: best two trials differ by 11 %; different session from locomotion
+TRI,2026-12-04,26/26,1.9,–,124 (2026-11-20),no: one usable trial; different session from locomotion
+BBM,2026-12-04,26/26,2.4,–,298 (2026-11-20),no: different session from locomotion
+BBL,2026-12-04,26/26,1.3,–,317 (2026-11-20),no: different session from locomotion
+DEL,2026-12-04,26/26,1.9,–,245 (2026-11-20),no: best two trials differ by 13 %; different session from locomotion
+UT,2026-12-04,26/26,3.9,–,302 (2026-12-02),no: one usable trial
+CP,2026-12-04,26/26,6.2,–,–,–
+MK,2026-12-04,26/26,2.1,–,–,–

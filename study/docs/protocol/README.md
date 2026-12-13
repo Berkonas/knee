@@ -10,7 +10,7 @@ participant data sheet (see [`study/README.md`](../../README.md)). EMG electrode
   workbook and from the design.
 * The **baseline countermovement jumps** (old step 16 / workbook section 4) are **dropped**.
 * The calibration model and the analysis summary moved out of the workbook into
-  [`analysis/legacy/workbook_analysis.py`](../../../analysis/legacy/workbook_analysis.py).
+  [`analysis/final_publication/code/calibration.py`](../../../analysis/final_publication/code/calibration.py).
 
 ---
 
@@ -52,7 +52,7 @@ information as `P01_C1_RAMP_T02` (C0 = no poles, C1 = standard, C2 = −5 cm, C3
 
 ## 2. Step-by-step procedure
 
-Do the steps in order. Times are approximate. "Workbook §n" means section *n* of the P01 tab.
+Do the steps in order. Times are approximate. "Workbook §n" means section *n* of the participant (P01) tab.
 
 | # | Phase | Step | Details / standard | Record in | Time (min) |
 |---|---|---|---|---|---|
@@ -70,16 +70,16 @@ Do the steps in order. Times are approximate. "Workbook §n" means section *n* o
 | 12 | MVC | Leg MVCs (ch1–4) | Warm-up, then 3 × 5 s maximal per muscle, 60 s rest between trials, 2 min between muscles, verbal encouragement. Redo if the best two differ by > 10 %. | Workbook §2 | 20 |
 | 13 | MVC | Arm MVCs (ch5–8) | Same protocol for triceps, upper trapezius, anterior deltoid, latissimus dorsi. | Workbook §2 | 20 |
 | 14 | Calibration | Pole-push on the scale | Rest (0 %), then 25 / 50 / 75 % BW × 3 holds each, 3 s steady, 30 s rest. The participant watches the scale to learn what light / medium / strong feels like. Record the actual reading and EMG. | Workbook §3 | 15 |
-| 15 | Calibration | Check the calibration fit | Run `analysis/legacy/workbook_analysis.py`: the arm muscle with the highest R² (ideally ≥ 0.8) is the estimator. Redo a level if a point is far off the line. | Script output | 5 |
+| 15 | Calibration | Check the calibration fit | Run `analysis/final_publication/code/run_analysis.py`: arm muscles that rise monotonically with the cue are the (ordinal) indicators. Redo a level if a point is far off the line. | Script output | 5 |
 | 16 | Trials | Familiarisation | 2–3 practice descents on each terrain, with and without poles. Not recorded. | – | 10 |
 | 17 | Trials | Run each trial | 1) start EMG, 2) start both cameras, 3) one loud clap seen by both cameras and marked on the EMG, 4) say the trial ID aloud, 5) walk at a comfortable self-selected speed, no handrail, 6) stop the cameras, 7) fill the row (file names, time, valid). | Workbook §4 | – |
 | 18 | Trials | Main block: 36 trials | Follow the run order: each terrain block, pole conditions in the listed order, 3 reps each. Change the pole length between conditions and check the mark. | Workbook §4 | 60 |
 | 19 | Trials | Pressure-cue block: 9 trials | Straight after the ramp block, standard poles: Strong / Light / Medium × 3 reps in the listed order. Cue: "push about as hard as on the scale at light / medium / strong". | Workbook §4 | 15 |
 | 20 | Trials | Rest and fatigue check | 1–2 min rest between conditions, 5 min between terrains. Ask about fatigue or pain; stop if there is pain. | Notes column | – |
 | 21 | After | Remove sensors, back up | Copy all videos and EMG files to two places the same day. Rename videos to the "Rename files to" column. | Workbook §4 | 15 |
-| 22 | After | EMG processing | `analysis/emg_processing.py`: band-pass 20–450 Hz, RMS. Per trial, mean RMS over the descent (first to last foot contact). Enter it in the ch1–8 RMS columns. | Workbook §4 | – |
+| 22 | After | EMG processing | `analysis/final_publication/code/run_analysis.py`: band-pass 20–450 Hz, RMS. Per trial, mean RMS over the descent (first to last foot contact). Enter it in the ch1–8 RMS columns. | Workbook §4 | – |
 | 23 | After | TrailBuddy app | Import the session; check pairing and clap sync (flag doubtful ones). Enter body measurements and trial conditions. Use "Est. pole load (%BW)" as the scenario pole force. Copy the app outputs back into the trial log. | Workbook §4 | – |
-| 24 | After | Review results | `analysis/legacy/workbook_analysis.py` (condition summaries, pressure-cue trade-off, correlations); later `analysis/make_figures.py`. | `analysis/results/` | – |
+| 24 | After | Review results | `analysis/final_publication/code/run_analysis.py` (all summaries, figures and tables). | `analysis/final_publication/` | – |
 
 **Total per participant:** about 3 h 20 min from consent to backup (steps 6–21).
 
@@ -147,7 +147,7 @@ stairs = number of steps × run (horizontal distance). Speed = distance ÷ stopw
 | System | Delsys Trigno (exports list "Trigno Mini sensor" channels) | Confirm the exact sensor model for the report. |
 | EMG sampling rate | 1925.9 Hz (from the export header) | ≥ 1000 Hz required. |
 | Accelerometer sampling rate | 148.1 Hz | Recorded on each sensor, not used yet. |
-| Band-pass filter | 20–450 Hz | 4th-order zero-phase Butterworth in `analysis/emg_processing.py`. |
+| Band-pass filter | 20–450 Hz | 4th-order zero-phase Butterworth in `analysis/final_publication/code/emg_processing.py`. |
 | RMS window, trial means | 100 ms | Walking trials. |
 | RMS window, MVC peak | 500 ms | MVC and resting values. |
 | Electrodes | The SOP was written for gelled Ag/AgCl pairs (20 mm spacing) plus a reference electrode. Trigno sensors have built-in electrode bars and no separate reference lead. **Describe what was actually used** in the report. | |
@@ -227,11 +227,11 @@ What this tells you for the report:
 ## 7. After the session
 
 1. Back up all videos and EMG files to two places the same day.
-2. EMG: put the Delsys CSV exports in `study/emg/P01/` and run `uv run --project app python analysis/emg_processing.py`.
+2. EMG: put the Delsys CSV exports in `analysis/results/emg/P01/P01_EMG_<date>/` and run `analysis/final_publication/code/run_analysis.py`.
 3. Video: import the session into the TrailBuddy app (see [`app/docs/user-guide.md`](../../../app/docs/user-guide.md)),
    check pairing and sync, enter the body measurements and conditions, analyse, and copy the app outputs into the
    trial log.
-4. Run `uv run --project app python analysis/legacy/workbook_analysis.py` for the condition summaries.
+4. The condition summaries come from the same run (`analysis/final_publication/tables/`).
 
 ## 8. Files
 
@@ -239,6 +239,6 @@ What this tells you for the report:
 |---|---|
 | Participant data sheet (body measures, MVC, calibration, trial log) | `study/TrailBuddy_Testing_SOP.xlsx` (local only) |
 | Original workbook before the 2026-12-01 cleanup | `study/archive/` (local only) |
-| Raw EMG exports | `study/emg/P01/` (local only) |
+| Raw EMG exports | `analysis/results/emg/P01/` (local only) |
 | Videos | `study/videos/` (local only; contain GPS metadata) |
 | Original protocol documents | [`study/docs/project/`](../project/) |
